@@ -7,7 +7,7 @@ body:
     id: team
     attributes:
       label: Sub-team
-      options: [Wings, Fuselage, Avionics, Launch and Recovery, Propulsion, Finance/Outreach, Club-wide]
+      options: [Wings, Fuselage, Avionics, Launch and Recovery, Business, Club-wide]
     validations: {required: true}
   - type: textarea
     id: what
