@@ -1,0 +1,15 @@
+! HSP airfoil tools. NX loads every .rtb in a startup folder listed by UGII_USER_DIR.
+TITLE HSP
+VERSION 170
+
+BEGIN_GROUP Airfoil
+  BUTTON HSP_PLACE_AIRFOIL
+  LABEL Place Airfoil
+  ACTION ${UGII_USER_DIR}/application/PlaceAirfoil.vb
+  RIBBON_STYLE IMAGE_TOP
+
+  BUTTON HSP_CHANGE_AIRFOIL
+  LABEL Change Airfoil
+  ACTION ${UGII_USER_DIR}/application/ChangeAirfoilProfile.vb
+  RIBBON_STYLE IMAGE_TOP
+END_GROUP
