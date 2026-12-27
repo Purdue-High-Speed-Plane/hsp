@@ -1,0 +1,43 @@
+name: Interface request
+description: Ask another sub-team to provide, change, or confirm something at a boundary
+title: "[Interface] "
+labels: ["type:interface"]
+body:
+  - type: dropdown
+    id: from
+    attributes:
+      label: Requesting sub-team
+      options: [Wings, Fuselage, Avionics, Launch and Recovery, Propulsion]
+    validations: {required: true}
+  - type: dropdown
+    id: to
+    attributes:
+      label: Sub-team that must respond
+      options: [Wings, Fuselage, Avionics, Launch and Recovery, Propulsion]
+    validations: {required: true}
+  - type: textarea
+    id: ask
+    attributes:
+      label: What you need (value, unit, tolerance)
+      description: Example: servo hatch opening at least 30 x 14 mm, centered at x = 880 mm.
+    validations: {required: true}
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it matters / what breaks without it
+    validations: {required: true}
+  - type: input
+    id: items
+    attributes:
+      label: Teamcenter Item ID(s)
+    validations: {required: true}
+  - type: input
+    id: needby
+    attributes:
+      label: Needed by
+      placeholder: YYYY-MM-DD
+  - type: input
+    id: doc
+    attributes:
+      label: Interface doc to update
+      placeholder: handbook/interfaces/wing-fuselage.md

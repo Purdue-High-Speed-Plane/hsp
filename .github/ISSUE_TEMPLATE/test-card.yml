@@ -1,0 +1,40 @@
+name: Test card
+description: Plan and record a bench, ground, or flight test
+title: "[Test] "
+labels: ["type:test"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Test name
+    validations: {required: true}
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options: [Bench, Ground, Launch rail, Flight, Material coupon]
+    validations: {required: true}
+  - type: input
+    id: items
+    attributes:
+      label: Article under test (Item ID / revision)
+    validations: {required: true}
+  - type: textarea
+    id: objective
+    attributes:
+      label: Objective and pass/fail criteria (numbers)
+    validations: {required: true}
+  - type: textarea
+    id: setup
+    attributes:
+      label: Setup and safety (PPE, spotters, abort criteria)
+    validations: {required: true}
+  - type: input
+    id: date
+    attributes:
+      label: Planned date
+      placeholder: YYYY-MM-DD
+  - type: textarea
+    id: results
+    attributes:
+      label: Results (fill in after). Link data and photos on Drive.

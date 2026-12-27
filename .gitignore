@@ -1,0 +1,19 @@
+# CAD: lives in Teamcenter only
+*.prt
+*.prt.*
+*.sldprt
+*.sldasm
+*.dlx.bak
+# MATLAB
+*.asv
+*.autosave
+slprj/
+*.mexw64
+# OS / editor
+.DS_Store
+Thumbs.db
+~$*
+# Big or binary dumps (use Drive)
+*.zip
+*.mat
+*.mp4

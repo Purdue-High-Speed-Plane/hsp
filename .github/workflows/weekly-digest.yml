@@ -1,0 +1,31 @@
+name: weekly-digest
+on:
+  schedule:
+    - cron: "0 13 * * 1"   # Mondays 13:00 UTC (8 AM EST / 9 AM EDT)
+  workflow_dispatch:
+permissions:
+  issues: write
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Build and open digest issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+        run: |
+          cutoff=$(date -u -d '14 days ago' +%Y-%m-%d)
+          {
+            echo "Automatic Monday digest for this repo."
+            echo
+            echo "### Blockers"
+            gh issue list -R "$REPO" -l blocker --state open --json number,title,assignees \
+              -q '.[] | "- #\(.number) \(.title) (\([.assignees[].login] | join(", ")))"'
+            echo
+            echo "### No activity in 14+ days"
+            gh issue list -R "$REPO" --state open --search "updated:<$cutoff" --json number,title,assignees \
+              -q '.[] | "- #\(.number) \(.title) (\([.assignees[].login] | join(", ")))"'
+            echo
+            echo "Due dates and the weekly iteration are on the HSP Board (Calendar and This week views)."
+          } > body.md
+          gh issue create -R "$REPO" --title "Weekly digest $(date -u +%Y-%m-%d)" --body-file body.md

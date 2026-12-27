@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Handbook
+    url: https://github.com/Purdue-High-Speed-Plane/hsp/tree/main/handbook
+    about: Check onboarding, naming, and troubleshooting first.

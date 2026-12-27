@@ -1,0 +1,22 @@
+name: checks
+on:
+  pull_request:
+  push:
+    branches: [main]
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate Teamcenter ID map
+        run: python3 scripts/validate_id_map.py
+      - name: Block forbidden or oversized files
+        run: |
+          bad=$(git ls-files | grep -Ei '\.(prt|sldprt|sldasm|zip|mat)$' || true)
+          if [ -n "$bad" ]; then echo "Forbidden file types (CAD/zip/mat belong on Teamcenter or Drive):"; echo "$bad"; exit 1; fi
+          big=$(git ls-files -z | xargs -0 -I{} sh -c 'test -f "{}" && [ $(stat -c%s "{}") -gt 5242880 ] && echo "{}"' || true)
+          if [ -n "$big" ]; then echo "Files over 5 MB (use Drive):"; echo "$big"; exit 1; fi
+      - name: Simple secret scan
+        run: |
+          if git grep -nEi '(api[_-]?key|secret|password|token)\s*[:=]\s*["'\''][^"'\'' ]{8,}' -- . ':!.github' ':!scripts'; then
+            echo "Possible secret found. Remove it and rotate it."; exit 1; fi

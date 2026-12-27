@@ -1,0 +1,44 @@
+name: Design review
+description: Record of a PDR, CDR, or smaller design review
+title: "[Review] "
+labels: ["type:review"]
+body:
+  - type: input
+    id: what
+    attributes:
+      label: What is being reviewed
+      placeholder: Tail structure (HT + VT) PDR
+    validations: {required: true}
+  - type: input
+    id: date
+    attributes:
+      label: Review date
+      placeholder: YYYY-MM-DD
+    validations: {required: true}
+  - type: input
+    id: items
+    attributes:
+      label: Teamcenter Item ID(s) and revisions
+    validations: {required: true}
+  - type: textarea
+    id: reviewers
+    attributes:
+      label: Reviewers
+      description: At least one person outside the owning sub-team.
+    validations: {required: true}
+  - type: textarea
+    id: checklist
+    attributes:
+      label: Checklist
+      description: Copy from handbook/reviews/design-review-checklist.md and tick off.
+      value: |
+        - [ ] Requirements traced
+        - [ ] Mass / CG updated
+        - [ ] Interfaces confirmed
+        - [ ] Loads / margins checked
+        - [ ] Manufacturing and assembly plan
+        - [ ] Risks and actions logged
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Outcome and action items (fill in after the review)
