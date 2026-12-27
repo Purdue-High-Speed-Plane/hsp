@@ -1,0 +1,5 @@
+part,subteam,supplier,link,qty,unit_cost_usd,status,owner,notes
+12g metal-gear servo (aileron),Wings,TBD,,2,,planned,TBD,2.04 kg*cm required (SF 1.4)
+12g micro plastic servo (elevator),Wings,TBD,,2,,planned,TBD,1.65 kg*cm required (SF 1.4)
+12g metal-gear servo (rudder),Wings,TBD,,1,,planned,TBD,1.87 kg*cm required (SF 1.4)
+28 mm UAV bungee cord,Launch and Recovery,mfubungee.com,https://mfubungee.com,2,,planned,TBD,Two parallel cords for the catapult

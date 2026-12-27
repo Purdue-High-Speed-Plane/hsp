@@ -1,0 +1,17 @@
+item_id,name,team,owner,status,revision,notes
+015115,P3_MASTER,Plane,PM,in work,,Aircraft master. Check-out restricted to PM. VERIFY owner/revision.
+015110,P3_WNG_TAIL_Asm,Wings,Johnathan,in work,A;3,Tail top assembly
+015114,P3_WNG_TAIL_Master,Wings,Johnathan,in work,,Tail master expressions. Teamcenter name may still have a hyphen: rename to underscore.
+015116,P3_WNG_HT_SubAsm,Wings,Johnathan,in work,,
+015102,P3_WNG_HT_Skin,Wings,Johnathan,in work,,
+015121,P3_WNG_HT_Rib,Wings,Johnathan,in work,,
+015112,P3_WNG_HT_Spar,Wings,Johnathan,in work,,
+015146,P3_WNG_HT_Elevator,Wings,Johnathan,in work,,Solid body
+015117,P3_WNG_VT_SubAsm,Wings,Johnathan,in work,,
+015074,P3_WNG_VT_Skin,Wings,Johnathan,in work,,
+015119,P3_WNG_VT_Spar,Wings,Johnathan,in work,,
+015120,P3_WNG_VT_Rib,Wings,Johnathan,in work,,
+015147,P3_WNG_VT_Rudder,Wings,Johnathan,in work,,Solid body
+015177,P3_PRP_TLA,Propulsion,TBD,in work,,Propulsion has no owner yet
+015179,P3_FUS_STRUCTURE_Asm,Fuselage,TBD,in work,,Teamcenter still shows P3_GOR_STRUCTURE_*: rename pending
+015180,P3_FUS_STRUCTURE_Master,Fuselage,TBD,in work,,Teamcenter still shows P3_GOR_STRUCTURE_*: rename pending
