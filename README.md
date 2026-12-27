@@ -5,7 +5,7 @@ Student team building a carbon-fiber electric prop RC plane (Plane 3) targeting 
 | Where | What |
 |---|---|
 | **Teamcenter** (NX) | All CAD, assemblies, BOM, WAVE links. Never store .prt files anywhere else. |
-| **GitHub** (this repo) | Code, tools, handbook, tasks, decisions. |
+| **GitHub** | Code, tools, handbook, tasks, decisions. |
 | **Google Drive** | Documents, slides, photos, test data, sponsor material. |
 
 ## Start here
