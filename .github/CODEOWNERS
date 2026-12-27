@@ -1,14 +1,15 @@
-# Teams: officers (org-wide maintainers) and team-leads. Fill the @..._LEAD / @TREASURER_USERNAME placeholders with real GitHub usernames.
+# Teams (slugs): officers, team-leads, wings, fuselage, avionics, launch-recovery, the-war-coffins
+# Later, individual usernames can be added next to the team.
 *                                   @Purdue-High-Speed-Plane/officers
 /handbook/teamcenter/               @Purdue-High-Speed-Plane/officers
-/handbook/procurement/              @TREASURER_USERNAME @Purdue-High-Speed-Plane/officers
+/handbook/procurement/              @Purdue-High-Speed-Plane/the-war-coffins @Purdue-High-Speed-Plane/officers
 /handbook/decisions/                @Purdue-High-Speed-Plane/team-leads
 /handbook/reviews/                  @Purdue-High-Speed-Plane/team-leads
 /matlab/lib/                        @Purdue-High-Speed-Plane/officers
 /tools/                             @Purdue-High-Speed-Plane/officers
 
-# Interface docs: both owning leads must be listed on each file
-/handbook/interfaces/wing-fuselage.md           @WINGS_LEAD @FUSELAGE_LEAD
-/handbook/interfaces/avionics-fuselage.md       @AVIONICS_LEAD @FUSELAGE_LEAD
-/handbook/interfaces/avionics-wings.md          @AVIONICS_LEAD @WINGS_LEAD
-/handbook/interfaces/launch-fuselage.md         @LAUNCH_LEAD @FUSELAGE_LEAD
+# Interface docs: both owning subteams are listed on each file
+/handbook/interfaces/wing-fuselage.md           @Purdue-High-Speed-Plane/wings @Purdue-High-Speed-Plane/fuselage
+/handbook/interfaces/avionics-fuselage.md       @Purdue-High-Speed-Plane/avionics @Purdue-High-Speed-Plane/fuselage
+/handbook/interfaces/avionics-wings.md          @Purdue-High-Speed-Plane/avionics @Purdue-High-Speed-Plane/wings
+/handbook/interfaces/launch-fuselage.md         @Purdue-High-Speed-Plane/launch-recovery @Purdue-High-Speed-Plane/fuselage
